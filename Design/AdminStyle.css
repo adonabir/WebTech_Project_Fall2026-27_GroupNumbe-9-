@@ -1,0 +1,292 @@
+/* ======================================================================
+   AdminStyle.css - Admin Dashboard theme (same orange look as Student pages)
+   ====================================================================== */
+body {
+    margin: 0;
+    padding: 0 16px 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #222;
+}
+.header {
+    text-align: center;
+    padding: 15px 0 5px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+.logo {
+    width: 80px;
+    height: 80px;
+    display: block;
+    margin: 0 auto 5px;
+}
+.header h1 {
+    color: #b5370f;
+    font-size: 30px;
+    margin: 5px 0;
+}
+.topnav {
+    max-width: 900px;
+    margin: 10px auto 20px;
+    background-color: #c2410c;
+    border-radius: 6px;
+    overflow: hidden;
+    display: flex;
+    flex-wrap: wrap;
+}
+.topnav a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 14px;
+    font-size: 14px;
+    font-weight: bold;
+}
+.topnav a:hover {
+    background-color: #ea580c;
+}
+.topnav a.active {
+    background-color: white;
+    color: #c2410c;
+}
+form, fieldset {
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+fieldset {
+    border: 1px solid #b91c1c;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    padding: 12px 20px;
+    background-color: white;
+}
+legend {
+    color: #b5370f;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 0 8px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+td {
+    padding: 8px 6px;
+    vertical-align: top;
+}
+td:first-child {
+    width: 30%;
+    font-weight: bold;
+    padding-top: 12px;
+}
+input[type="text"], input[type="email"], input[type="tel"], input[type="password"], input[type="number"], input[type="date"], input[type="file"], select, textarea {
+    width: 100%;
+    max-width: 420px;
+    padding: 8px 10px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+textarea {
+    height: 80px;
+    resize: vertical;
+}
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #c2410c;
+}
+.choice {
+    display: inline-block;
+    margin: 4px 14px 4px 0;
+    font-weight: normal;
+    font-size: 14px;
+}
+.hint {
+    color: #666666;
+    font-size: 12px;
+    margin: 3px 0 0;
+}
+.error {
+    color: #dc2626;
+    font-size: 12px;
+    margin: 4px 0 0;
+    font-weight: bold;
+}
+#ResultText {
+    margin: 10px 0;
+}
+#ResultText.success, #ResultText.failed {
+    padding: 12px 16px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 14px;
+}
+#ResultText.success {
+    background-color: #ecfdf5;
+    color: #065f46;
+    border: 1px solid #a7f3d0;
+}
+#ResultText.failed {
+    background-color: #fef2f2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+}
+.btn {
+    display: inline-block;
+    background-color: #c2410c;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    margin: 0 10px 10px 0;
+}
+.btn:hover {
+    background-color: #9a3412;
+}
+.btn-gray {
+    background-color: #e5e7eb;
+    color: #333333;
+}
+.btn-gray:hover {
+    background-color: #d1d5db;
+}
+.note {
+    color: #666666;
+    font-size: 13px;
+    margin: 0;
+}
+.menu {
+    padding: 10px 0 0;
+}
+.logtable td:first-child {
+    width: auto;
+    font-weight: normal;
+    padding-top: 8px;
+}
+.logtable th {
+    background-color: #c2410c;
+    color: white;
+    text-align: left;
+    padding: 8px;
+}
+.logtable td {
+    border-bottom: 1px solid #eeeeee;
+    padding: 8px;
+    font-size: 14px;
+}
+.footer {
+    text-align: center;
+    color: #666666;
+    margin-top: 35px;
+    font-size: 13px;
+    border-top: 1px solid #dddddd;
+    padding-top: 15px;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+@media (max-width: 768px) {
+    td { display: block; width: 100%; }
+    td:first-child { width: 100%; padding-bottom: 0; }
+    .logtable td { display: table-cell; }
+}
+
+
+/* Screenshot-matched layout for System Settings and Activity Logs only */
+.logs-page, .settings-page {
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.logs-page .header, .settings-page .header {
+    max-width: 1125px;
+    padding-top: 10px;
+    padding-bottom: 12px;
+}
+.logs-page .header h1, .settings-page .header h1 {
+    font-size: 36px;
+}
+.logs-page .topnav, .settings-page .topnav {
+    max-width: 1125px;
+    margin-top: 12px;
+    margin-bottom: 24px;
+}
+.logs-page .topnav a, .settings-page .topnav a {
+    padding: 15px 17px;
+    font-size: 16px;
+}
+.logs-page form, .settings-page form,
+.logs-page fieldset, .settings-page fieldset {
+    max-width: 1125px;
+}
+.logs-page fieldset, .settings-page fieldset {
+    padding: 16px 26px;
+    margin-bottom: 24px;
+}
+.logs-page legend, .settings-page legend {
+    font-size: 23px;
+}
+.logs-page td, .settings-page td {
+    padding: 10px 7px;
+}
+.logs-page td:first-child, .settings-page td:first-child {
+    width: 30%;
+    font-size: 18px;
+    padding-top: 12px;
+}
+.logs-page input[type="date"], .logs-page select,
+.settings-page input[type="text"], .settings-page input[type="email"],
+.settings-page input[type="number"] {
+    max-width: 525px;
+    min-height: 44px;
+    font-size: 16px;
+    padding: 9px 12px;
+}
+.logs-page .hint {
+    font-size: 14px;
+    margin-top: 4px;
+}
+.logs-page .logtable th, .logs-page .logtable td {
+    font-size: 18px;
+    padding: 10px;
+}
+.logs-page .logtable td:first-child {
+    width: auto;
+    font-size: 18px;
+    padding-top: 10px;
+}
+.logs-page .form-actions, .settings-page .form-actions {
+    max-width: 1125px;
+}
+.logs-page .btn, .settings-page .btn {
+    font-size: 18px;
+    padding: 12px 26px;
+}
+.settings-page #ResultText.success {
+    display: block;
+    margin: 18px auto 0;
+    max-width: 1085px;
+    padding: 16px 20px;
+    font-size: 17px;
+}
+.settings-page .choice, .logs-page .choice {
+    font-size: 16px;
+}
+.settings-page input[type="radio"], .settings-page input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+}
+.logs-page .footer, .settings-page .footer {
+    max-width: 1125px;
+}
+@media (max-width: 768px) {
+    .logs-page .header h1, .settings-page .header h1 { font-size: 28px; }
+    .logs-page .topnav a, .settings-page .topnav a { padding: 11px 12px; }
+    .logs-page td:first-child, .settings-page td:first-child { font-size: 16px; }
+    .logs-page .logtable td { display: table-cell; font-size: 13px; }
+    .logs-page .logtable th { font-size: 14px; }
+}

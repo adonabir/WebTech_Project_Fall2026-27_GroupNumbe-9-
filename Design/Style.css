@@ -1,0 +1,573 @@
+/* ======================================================================
+   Style.css  -  shared by index.html and all user pages
+   that sets its colour through the --theme variable.
+   ====================================================================== */
+
+body
+{
+    --theme: #1f4e79;          /* default (index page) */
+    margin: 0;
+    padding: 0 16px 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f5f8;
+    color: #222;
+}
+
+body.student   { --theme: #b5530b; }
+body.faculty   { --theme: #0b7a75; }
+body.admin     { --theme: #1f4e79; }
+
+#logo
+{
+    display: block;
+    width: 90px;
+    margin: 15px auto 0;
+}
+
+/* ---------- header + navigation ---------- */
+
+.header
+{
+    text-align: center;
+    padding: 10px;
+}
+
+.header h1
+{
+    color: var(--theme);
+    margin: 10px 0 5px;
+}
+
+.topnav
+{
+    max-width: 900px;
+    margin: 0 auto 20px;
+    background-color: var(--theme);
+    border-radius: 6px;
+    overflow: hidden;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.topnav a
+{
+    color: white;
+    text-decoration: none;
+    padding: 12px 16px;
+    font-size: 15px;
+}
+
+.topnav a:hover
+{
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.topnav a.active
+{
+    background-color: white;
+    color: var(--theme);
+    font-weight: bold;
+}
+
+/* ---------- index page cards ---------- */
+
+.user-grid
+{
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+}
+
+.user-card
+{
+    background-color: white;
+    border-radius: 8px;
+    padding: 18px;
+    text-align: center;
+    border-top: 6px solid var(--theme);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.user-card.student   { --theme: #b5530b; }
+.user-card.faculty   { --theme: #0b7a75; }
+.user-card.admin     { --theme: #1f4e79; }
+
+.user-card h2
+{
+    color: var(--theme);
+    margin-top: 0;
+}
+
+.user-btn
+{
+    background-color: var(--theme);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 16px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.user-btn:hover
+{
+    opacity: 0.85;
+}
+
+/* the same button when it is a link (dashboard) */
+a.user-btn
+{
+    display: inline-block;
+    text-decoration: none;
+}
+
+.welcome
+{
+    font-size: 16px;
+    color: #444;
+    margin: 0 0 14px;
+}
+
+/* ---------- forms ---------- */
+
+form
+{
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+fieldset
+{
+    background-color: white;
+    border: 2px solid var(--theme);
+    border-radius: 8px;
+    margin-bottom: 16px;
+    padding: 10px 16px;
+}
+
+legend
+{
+    color: var(--theme);
+    font-weight: bold;
+    padding: 0 6px;
+}
+
+table
+{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td
+{
+    padding: 6px 4px;
+    vertical-align: top;
+}
+
+td:first-child
+{
+    width: 32%;
+    font-weight: bold;
+    padding-top: 10px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="password"],
+input[type="number"],
+input[type="date"],
+input[type="time"],
+select,
+textarea
+{
+    width: 100%;
+    max-width: 380px;
+    padding: 7px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+/* two small fields side by side in one cell (credit + grade in the GPA page) */
+.half
+{
+    width: 48%;
+    max-width: 185px;
+}
+
+textarea
+{
+    height: 70px;
+    resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus
+{
+    outline: 2px solid var(--theme);
+    border-color: var(--theme);
+}
+
+.choice
+{
+    display: inline-block;
+    margin: 4px 14px 4px 0;
+    font-weight: normal;
+}
+
+.hint
+{
+    font-size: 12px;
+    color: #666;
+    margin: 4px 0 0;
+}
+
+.hint a
+{
+    color: var(--theme);
+}
+
+.error
+{
+    color: red;
+    font-size: 13px;
+    margin: 4px 0 0;
+}
+
+/* result box above the buttons */
+#ResultText.success,
+#ResultText.failed
+{
+    padding: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+#ResultText.success
+{
+    background-color: #e3f6e3;
+    color: #1b6e1b;
+    border: 1px solid #1b6e1b;
+}
+
+#ResultText.failed
+{
+    background-color: #fde8e8;
+    color: #b00000;
+    border: 1px solid #b00000;
+}
+
+#submit,
+#reset,
+.small-btn
+{
+    padding: 10px 22px;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-right: 8px;
+}
+
+#submit
+{
+    background-color: var(--theme);
+    color: white;
+}
+
+#reset
+{
+    background-color: #ccc;
+}
+
+.small-btn
+{
+    padding: 6px 12px;
+    font-size: 13px;
+    background-color: #ddd;
+}
+
+/* ---------- footer ---------- */
+
+.footer
+{
+    text-align: center;
+    color: #777;
+    margin-top: 25px;
+}
+
+/* ---------- small screens ---------- */
+
+@media (max-width: 600px)
+{
+    td
+    {
+        display: block;
+        width: 100%;
+    }
+
+    td:first-child
+    {
+        width: 100%;
+        padding-bottom: 0;
+    }
+}
+
+
+/* ======================================================================
+   Home page + Login page layout (own design: banner, role rows, split login)
+   ====================================================================== */
+
+.page
+{
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* ---------- home page ---------- */
+
+.hero
+{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: var(--theme);
+    color: white;
+    border-radius: 0 0 14px 14px;
+    padding: 22px 26px;
+    margin: 0 -16px 24px;
+}
+
+.hero-logo
+{
+    width: 78px;
+    background-color: white;
+    border-radius: 50%;
+    padding: 4px;
+}
+
+.hero-text
+{
+    flex: 1;
+}
+
+.hero-text h1
+{
+    margin: 0 0 4px;
+    font-size: 28px;
+}
+
+.hero-text p
+{
+    margin: 0;
+    opacity: 0.9;
+}
+
+.hero-links a
+{
+    display: block;
+    color: white;
+    font-size: 14px;
+    text-align: right;
+    margin: 3px 0;
+}
+
+.section-title
+{
+    color: #444;
+    font-size: 16px;
+    margin: 0 0 10px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.role-row
+{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background-color: white;
+    border-radius: 10px;
+    border-left: 8px solid var(--theme);
+    padding: 14px 18px;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.role-row.student   { --theme: #b5530b; }
+.role-row.faculty   { --theme: #0b7a75; }
+.role-row.admin     { --theme: #1f4e79; }
+
+.role-badge
+{
+    flex: none;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background-color: var(--theme);
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 46px;
+}
+
+.role-info
+{
+    flex: 1;
+}
+
+.role-info h2
+{
+    margin: 0 0 3px;
+    font-size: 18px;
+    color: var(--theme);
+}
+
+.role-info p
+{
+    margin: 0;
+    font-size: 14px;
+    color: #555;
+}
+
+/* ---------- login page: split layout ---------- */
+
+.login-wrap
+{
+    max-width: 820px;
+    margin: 30px auto 0;
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+}
+
+.login-side
+{
+    background-color: var(--theme);
+    color: white;
+    padding: 28px 24px;
+}
+
+.login-side .side-logo
+{
+    width: 70px;
+    background-color: white;
+    border-radius: 50%;
+    padding: 4px;
+}
+
+.login-side h2
+{
+    margin: 14px 0 6px;
+}
+
+.login-side p
+{
+    margin: 0 0 18px;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.side-nav a
+{
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    margin-bottom: 4px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.side-nav a:hover
+{
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.side-nav a.active
+{
+    background-color: white;
+    color: var(--theme);
+    font-weight: bold;
+}
+
+.login-main
+{
+    background-color: white;
+    padding: 28px 30px;
+}
+
+.login-main form
+{
+    max-width: none;
+}
+
+.login-main h1
+{
+    color: var(--theme);
+    margin: 0 0 18px;
+    font-size: 24px;
+}
+
+.field
+{
+    margin-bottom: 14px;
+}
+
+.field > label
+{
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.field > label.choice
+{
+    display: inline-block;
+    font-weight: normal;
+    margin-bottom: 0;
+}
+
+.login-main input[type="text"],
+.login-main input[type="password"]
+{
+    max-width: none;
+}
+
+.login-main #submit
+{
+    width: 100%;
+    margin: 6px 0 8px;
+}
+
+.login-main #reset
+{
+    width: 100%;
+    margin: 0;
+}
+
+@media (max-width: 700px)
+{
+    .login-wrap
+    {
+        grid-template-columns: 1fr;
+    }
+
+    .hero
+    {
+        flex-wrap: wrap;
+    }
+
+    .role-row
+    {
+        flex-wrap: wrap;
+    }
+}
